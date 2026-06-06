@@ -67,7 +67,7 @@ pip install -r requirements.txt
 
 Karena file binary model ML berukuran besar (~938 MB), file model tersebut tidak di-commit ke Git. Silakan unduh folder model yang sudah jadi dari tautan berikut:
 
-👉 **[Tautan Unduh Model (Google Drive) - MASUKKAN LINK GDRIVE ANDA DISINI]**
+👉(https://drive.google.com/file/d/1xF_2ozcBxjlR4GEB6s07jQ9OO261z8OJ/view?usp=sharing)
 
 Setelah diunduh, ekstrak dan letakkan file model ke dalam folder proyek sehingga strukturnya menjadi:
 - `models/bertopic_model`
