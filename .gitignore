@@ -1,0 +1,53 @@
+# .gitignore for E-Commerce Customer Intelligence Project
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables (SENSITIVE - NEVER commit)
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Model files (too large for Git — tidak di-push)
+models/indobert_sentiment_binary/
+models/bertopic_model
+# topic_mapping.json tetap di-push (file kecil, penting)
+!models/topic_mapping.json
+
+# Database (local storage)
+data/predictions.db
+
+# Raw & processed data (optional — uncomment if you want to exclude)
+# data/raw/
+# data/processed/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & training outputs
+logs/
+results/
+results_binary/
+logs_binary/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/

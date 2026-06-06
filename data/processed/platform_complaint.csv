@@ -1,0 +1,20 @@
+app_name,complaint_category,count
+Shopee,Account & Verification,43
+Shopee,Application Issues,108
+Shopee,Customer Service,24
+Shopee,General Feedback,20
+Shopee,Logistics,367
+Shopee,Payment & Transaction Issues,117
+Shopee,Pricing,11
+Shopee,Promotion & Marketing,133
+Shopee,Shopping Experience,38
+Tokopedia,Account & Verification,103
+Tokopedia,Application Issues,265
+Tokopedia,Customer Service,49
+Tokopedia,General Feedback,31
+Tokopedia,Healthcare Services,75
+Tokopedia,Logistics,470
+Tokopedia,Payment & Transaction Issues,266
+Tokopedia,Pricing,28
+Tokopedia,Promotion & Marketing,400
+Tokopedia,Shopping Experience,84
